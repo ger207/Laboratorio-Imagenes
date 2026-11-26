@@ -20,8 +20,6 @@ Luego se abrirá automáticamente en tu navegador en: `http://localhost:8501`.
 
 ---
 
-## 🎓 Guía para la Defensa en Clase
-
 Esta sección responde directamente a las pautas de evaluación del trabajo:
 
 ### 1. ¿Qué tecnología elegiste y por qué frente a otras opciones?
